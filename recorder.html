@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Audio Recorder MP3</title>
+  <link rel="stylesheet" href="recorder.css" />
+</head>
+<body>
+  <main>
+    <h1>🎙️ Audio Recorder MP3</h1>
+
+    <section class="card">
+      <div class="row">
+        <label>Nguồn thu
+          <select id="source"></select>
+        </label>
+        <label id="deviceWrap">Micro
+          <select id="device"></select>
+        </label>
+        <label>Chất lượng
+          <select id="bitrate">
+            <option value="96">96 kbps</option>
+            <option value="128">128 kbps</option>
+            <option value="192" selected>192 kbps</option>
+            <option value="320">320 kbps</option>
+          </select>
+        </label>
+      </div>
+      <p id="hint" class="hint"></p>
+
+      <canvas id="meter" width="600" height="80"></canvas>
+      <div id="timer">00:00</div>
+
+      <div class="controls">
+        <button id="btnStart" class="primary">● Bắt đầu</button>
+        <button id="btnPause" disabled>❚❚ Tạm dừng</button>
+        <button id="btnStop" disabled>■ Dừng</button>
+      </div>
+      <p id="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>Bản ghi</h2>
+      <ul id="list"><li class="empty">Chưa có bản ghi nào.</li></ul>
+    </section>
+    <section class="card donate" id="donate" hidden>
+      <h2></h2>
+      <div class="donate-body">
+        <img alt="Mã QR ủng hộ" hidden />
+        <div>
+          <p class="msg"></p>
+          <div class="bank"></div>
+          <a class="link" target="_blank" rel="noopener" hidden>💛 Ủng hộ qua Ko-fi / PayPal</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="recorder.js"></script>
+  <script src="donate.js"></script>
+</body>
+</html>

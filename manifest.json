@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Audio Recorder MP3",
+  "version": "1.2.0",
+  "description": "Thu âm từ micro hoặc âm thanh tab (vd. Suno) và tải file MP3 về máy.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "tabCapture",
+    "activeTab",
+    "sidePanel"
+  ],
+  "action": {
+    "default_title": "Mở trình thu âm bên cạnh tab này",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "recorder.html"
+  }
+}
